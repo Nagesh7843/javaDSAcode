@@ -1,0 +1,5 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "java.debug.settings.onBuildFailureProceed": true,
+    "github.copilot.nextEditSuggestions.enabled": false
+}

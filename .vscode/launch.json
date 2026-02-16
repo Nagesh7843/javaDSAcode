@@ -1,0 +1,188 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "testclass",
+            "request": "launch",
+            "mainClass": "testclass",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "LinkedList",
+            "request": "launch",
+            "mainClass": "LinkedList",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "QuestionArraylist",
+            "request": "launch",
+            "mainClass": "QuestionArraylist",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "peakelement",
+            "request": "launch",
+            "mainClass": "peakelement",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "shiftarrayelement",
+            "request": "launch",
+            "mainClass": "shiftarrayelement",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "maxwater",
+            "request": "launch",
+            "mainClass": "maxwater",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "multidimensionalArraylist",
+            "request": "launch",
+            "mainClass": "multidimensionalArraylist",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "Arraylist",
+            "request": "launch",
+            "mainClass": "Arraylist",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "copy_constructure",
+            "request": "launch",
+            "mainClass": "copy_constructure",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "duplicateelement",
+            "request": "launch",
+            "mainClass": "duplicateelement",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "grid",
+            "request": "launch",
+            "mainClass": "grid",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "devide_and_conqure",
+            "request": "launch",
+            "mainClass": "devide_and_conqure",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "mergesort",
+            "request": "launch",
+            "mainClass": "mergesort",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "tillingproblem",
+            "request": "launch",
+            "mainClass": "tillingproblem",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "recursion",
+            "request": "launch",
+            "mainClass": "recursion",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "Abstract",
+            "request": "launch",
+            "mainClass": "Abstract",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "reversektimes",
+            "request": "launch",
+            "mainClass": "reversektimes",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "function_overriding",
+            "request": "launch",
+            "mainClass": "function_overriding",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "Inheritance_in_java",
+            "request": "launch",
+            "mainClass": "Inheritance_in_java",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "type": "java",
+            "name": "OOPS",
+            "request": "launch",
+            "mainClass": "OOPS",
+            "projectName": "DSA code + JAVA_8735db7"
+        },
+        {
+            "name": "(gdb) Attach",
+            "type": "cppdbg",
+            "request": "attach",
+            "program": "enter program name, for example ${workspaceFolder}/a.exe",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/path/to/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Set Disassembly Flavor to Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ]
+        },
+        {
+            "name": "(gdb) Attach",
+            "type": "cppdbg",
+            "request": "attach",
+            "program": "enter program name, for example ${workspaceFolder}/a.exe",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/path/to/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Set Disassembly Flavor to Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagesh Gaikwad - Professional Resume</title>
+    <style>
+        :root {
+            --primary-blue: #1a3a5f;
+            --accent-blue: #3498db;
+            --text-dark: #2c3e50;
+            --text-light: #555;
+            --border-color: #dcdde1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.5;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            color: var(--text-dark);
+        }
+
+        .resume-page {
+            background: #fff;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.2em;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .contact-links {
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+
+        .contact-links a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 22px;
+        }
+
+        h2 {
+            font-size: 1.1em;
+            color: var(--primary-blue);
+            border-bottom: 2px solid var(--primary-blue);
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .entry {
+            margin-bottom: 12px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .entry-sub {
+            font-style: italic;
+            color: var(--text-light);
+            font-size: 0.95em;
+            margin-bottom: 4px;
+        }
+
+        ul {
+            margin: 5px 0 0 18px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .skill-cat {
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .resume-page { box-shadow: none; padding: 0; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-page">
+    <header>
+        <h1>Nagesh Gaikwad</h1>
+        <div class="contact-links">
+            Ichalkaranji, Maharashtra | +91 7843000607<br>
+            <a href="mailto:gnagesh550@gmail.com">gnagesh550@gmail.com</a> | <br>
+            <a href="https://linkedin.com/in/nagesh-gaikwad">LinkedIn : https://linkedin.com/in/nagesh-gaikwad</a> |<br> 
+            <a href="https://leetcode.com/nagesh7843">LeetCode : https://leetcode.com/nagesh7843</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Education</h2>
+        <div class="entry">
+            <div class="entry-header">
+                <span>Sharad Institute of Technology College of Engineering (SITCOE)</span>
+                <span>2024 – 2028</span>
+            </div>
+            <div class="entry-sub">Bachelor of Technology in Computer Science & Engineering</div>
+            <ul>
+                <li>Studying core CS subjects: Data Structures & Algorithms, OS, and Computer Networks.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>OBJECTIVE</h2>
+        <div class="skills-container">
+            <p>Computer Science undergraduate seeking an active role in the college committee to contribute to event coordination, student engagement, and smooth execution of academic and cultural activities.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Leadership & Experience</h2>
+        <div class="entry">
+            <div class="entry-header">
+                <span>Event Coordinator</span>
+                <span> </span>
+            </div>
+            <div class="entry-sub">First Year – B.Tech CSE, SITCOE</div>
+            <ul>
+                <li>Coordinated student participation and assisted in organizing academic events.</li>
+                <li>Contributed in decision-making, problem analysis, and execution support.</li>
+            </ul>
+        </div>
+        <div class="entry">
+            <div class="entry-header">
+                <span>Cultural Committee Member & Class Monitor</span>
+                <span> </span>
+            </div>
+            <div class="entry-sub">Higher Secondary Education (11th & 12th)</div>
+            <ul>
+                <li>Positioned as a class monitor during the 11th </li>
+                <li>Acted as a liaison between faculty and students; supported event execution and managing.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+            <div><span class="skill-cat">Languages:</span> Java (DSA focus), Python, C, C++</div>
+            <div><span class="skill-cat">Backend:</span> FastAPI, Flask</div>
+            <div><span class="skill-cat">Databases:</span> MongoDB</div>
+            <div><span class="skill-cat">Tools:</span> Git, GitHub, VS Code</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="entry">
+            <div class="entry-header">
+                <span>Phantom AI – Personal Assistant</span>
+            </div>
+            <ul>
+                <li>Developed a modular AI assistant to handle queries and automate system-level tasks.</li>
+                <li>Utilized Git for version control and maintained clean, documented code.</li>
+            </ul>
+        </div>
+        <div class="entry">
+            <div class="entry-header">
+                <span>MindClone — Production-Grade RAG Backend</span>
+            </div>
+            <ul>
+                <li>Built a real RAG pipeline (ingest → chunk → embed → store → retrieve → generate)</li>
+                <li>Built a system to extract answers from text datasets using preprocessing and API integration.</li>
+            </ul>
+        </div>
+        <div class="entry">
+            <div class="entry-header">
+                <span>Bulk SMS Platform (Fast2SMS-like System)</span>
+            </div>
+            <ul>
+                <li>Solved a real operational problem.</li>
+                <li>Implemented credits, messaging logic, automation</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Achievements & Activities</h2>
+        <ul>
+            <li><strong>LeetCode:</strong> Solved 60+ problems with focus on Arrays and Strings.</li>
+            <li><strong>Soft Skills:</strong> Strong coordination and administration skills developed through monitor roles.</li>
+            <li><strong>High tolerance for pressure: </strong> Demonstrated ability to remain calm and effective during academic and high-pressure situations., </li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>

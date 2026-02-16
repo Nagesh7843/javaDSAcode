@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+
+  <body>
+    <form name="form1">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required ><br><br>
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required ><br><br>
+
+      <label for="mobile">Mobile Number:</label><br>
+      <input 
+        type="tel"  id="mobile" name="mobile" pattern="[0-9]{10}" required/><br /><br />
+
+      <label>Gender:</label><br >
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label><br />
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label><br ><br >
+
+      <label for="color">Favourite Colour:</label><br >
+      <input type="color" id="color" name="color" /><br ><br >
+
+      <input 
+        type="button" id="button" value="Submit" onclick="display()"><br><br>
+
+      <textarea id="output" rows="8" cols="40"></textarea>
+    </form>
+
+    <script>
+      function display() {
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let mobile = document.getElementById("mobile").value.trim();
+        let gender = document.querySelector('input[name="gender"]:checked');
+        let color = document.getElementById("color").value;
+
+        if (name === "") {
+          alert("Please enter your name.");
+          return;
+        }
+
+        let emailPattern = /^[A-Za-z][A-Za-z0-9._%+-]*@[A-Za-z0-9.-]+\.(com|in|net)$/;
+
+        if (email === "") {
+          alert("Please enter your email.");
+          return;
+        }
+
+        if (!emailPattern.test(email)) {
+          alert("Enter Valid Email");
+          return;
+        }
+
+        if (mobile === "") {
+          alert("Please enter your mobile number.");
+          return;
+        }
+
+        if (!/^[0-9]{10}$/.test(mobile)) {
+          alert("Mobile number must be 10 digits.");
+          return;
+        }
+
+        if (!gender) {
+          alert("Please select your gender.");
+          return;
+        }
+
+        document.getElementById("output").value =
+          "Name: " + name +
+          "\nEmail: " + email +
+          "\nMobile: " + mobile +
+          "\nGender: " + gender.value +
+          "\nFavourite Colour: " + color;
+      }
+    </script>
+  </body>
+</html>
